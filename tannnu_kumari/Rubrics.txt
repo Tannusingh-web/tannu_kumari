@@ -1,0 +1,73 @@
+Rubrics:
+
+1. The Landing Page renders the game title, a tagline, and a Start Game button with no console errors.
+
+2. The Story Intro Screen renders the opening narrative text and a Begin Mission button.
+
+3. The game timer starts counting upward when the player clicks Begin Mission on the Story Intro Screen.
+
+4. The move counter starts at 0 when the player clicks Begin Mission.
+
+5. The Lab Map Screen renders all six lab room tiles, each with a label.
+
+6. Five of the six room tiles show a lock icon and are not clickable at game start.
+
+7. Each Lab Map tile indicates whether the room has been visited and whether its puzzle has been solved.
+
+8. The Room View Screen displays the room name, current timeline label (past or future), interactive objects, collectible item slot, and story fragment.
+
+9. The Toggle Timeline button is present on every Room View Screen.
+
+10. The Object Change Puzzle Screen displays the past view objects and future view objects of the room and allows the player to click object labels to mark changes.
+
+11. The Time Door Puzzle Screen displays a prompt and an input area for the player to enter or select a solution.
+
+12. The Inventory Bar is visible at the bottom of every room screen and every puzzle screen.
+
+13. The Timeline Stability Meter is visible on all room and puzzle screens and displays a numeric percentage.
+
+14. The Final Repair Screen is not accessible until the timeline stability meter reaches 100 percent.
+
+15. The Final Repair Screen displays total time elapsed, total moves used, total items collected, and a Finalise Repair button.
+
+16. The Result Screen displays the outcome, final score, time elapsed, moves used, and a Play Again button.
+
+17. Clicking Toggle Timeline on a Room View Screen switches the displayed objects from the past view to the future view.
+
+18. Clicking Toggle Timeline on a Room View Screen switches the story fragment to the version for the new timeline view.
+
+19. The move counter increments by 1 each time the Toggle Timeline button is clicked within a room.
+
+20. The move counter increments by 1 each time the player navigates to a new room from the Lab Map Screen.
+
+21. Clicking an interactive object in a room view displays its description text.
+
+22. Clicking the collectible item slot in a room view adds the item to the inventory bar.
+
+23. Clicking an already-collected item slot a second time does not add a duplicate to the inventory bar.
+
+24. A room unlocks on the Lab Map Screen when its defined unlock condition is met.
+
+25. Marking the correct set of changed objects in an object change puzzle marks the puzzle as solved and increases the stability meter by 10 percent.
+
+26. Marking incorrect objects in an object change puzzle does not mark the puzzle as solved and displays an error message.
+
+27. Submitting the correct answer to a time door puzzle marks it as solved and increases the stability meter by 10 percent.
+
+28. Submitting an incorrect answer to a time door puzzle does not mark it as solved and displays an error message.
+
+29. The ten puzzles include at least five of type objectChange and at least four of type timeDoor.
+
+30. The timeline stability meter reaches exactly 100 percent after all ten puzzles are solved.
+
+31. The scoring formula 2000 - (moves used x 5) + (items collected x 50) produces the correct result on the Result Screen.
+
+32. The final score does not go below 0 regardless of how many moves are used.
+
+33. All six rooms are present in the backend API response with the fields id, name, pastView, futureView, collectibleItem, puzzle, and unlockCondition.
+
+34. All ten puzzles are present in the backend API response with the fields id, name, type, description, solution, and relatedRoom.
+
+35. No TypeScript any type appears in any .ts or .tsx file.
+
+36. The project starts with npm install followed by npm run dev and the game is reachable in a browser at localhost.
